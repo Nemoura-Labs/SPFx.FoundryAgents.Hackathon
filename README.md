@@ -1,12 +1,14 @@
 # SPFx Foundry Agents — Hackathon submission
 
-![SPFx Foundry Agents Cover](https://www.nemoura.com/wp-content/uploads/assets/microsoft/spfx-foundry-agents-cover.jpg)
+[![SPFx Foundry Agents: watch the video](https://img.youtube.com/vi/nfPgAZ7pu34/maxresdefault.jpg)](https://youtu.be/nfPgAZ7pu34)
 
 This repository is for the **hackathon submission, presentation, and video** — not the application code.
 
 - **Presentation:** [SPFx Foundry Agents (Gamma)](https://spfx-foundry-agents-q4yxhnm.gamma.site/)
 - **Video:** [SPFx Foundry Agents - How to Embed Azure AI Foundry Agents in SharePoint & Microsoft Teams with SPFx](https://youtu.be/nfPgAZ7pu34)
-- **Source code:** SPFx.FoundryAgents (separate repo — private for the moment)
+- **Source code (open source, MIT):** [spfx-foundry-agents](https://github.com/Youssef-El-Garmit/spfx-foundry-agents)
+- **Product page:** [Foundry Agents on nemoura.com](https://nemoura.com/en/foundry-agents)
+- **Install guide:** [Install Foundry Agents in SharePoint and Teams, step by step](https://nemoura.com/en/guides/install-foundry-agents-sharepoint-teams)
 
 ---
 
